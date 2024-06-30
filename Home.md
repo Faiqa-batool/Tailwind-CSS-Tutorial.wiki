@@ -25,4 +25,5 @@ Code is running, and open in live server.
 ## Here is an example Tailwind css project:
 
 
+![Bull's Eye using Tailwind css](https://github.com/Faiqa-batool/Tailwind-CSS-Tutorial/assets/115587465/c302cacb-b818-49d9-a39a-60652030a2dc)
 
